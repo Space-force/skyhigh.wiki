@@ -1,5 +1,10 @@
 Welcome to the skyhigh wiki!
 
+Env:
+30km, 
+-50 deg C 
+and less then 1% atmospheres.
+
 Tech
 * GPS
 * Cellphone Module
