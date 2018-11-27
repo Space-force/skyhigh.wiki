@@ -9,7 +9,7 @@ Tech
 * GPS
 * Cellphone Module
 * Camera
-* Zigbee modules/antennas 
+* Lora antenna: 915 Mhz is used in the US. 868 Mhz is UK/Europe. 
 * "The voltage supplied by batteries is temperature dependent and for most batteries when the temperature drops below 0 deg C they struggle to supply the necessary voltage. Lithium batteries however are far more resilient and nearly all flights use the unrechargeable Lithium Energizers which are easy to get hold of. Another possibility are Lithium Polymer cells, these are rechargeable and can supply a large current however they haven't been rigorously flight tested and there are concerns about maintenance of their structural integrity - unfortunately Lithium cells when damaged can become unstable and explode!"
 
 
